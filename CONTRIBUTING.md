@@ -1,9 +1,18 @@
 # Contributing
 
-The compensation hypothesis is testable on any hardware with a power meter.
+This repository is a public paper scaffold. Contributions should improve public-safe framing, research questions, documentation structure, or review checklists.
 
-1. Prune heads from any transformer model using `code/surgery/head_pruner.py`
-2. Measure power with your own instrument
-3. Capture per-layer timing using PyTorch forward hooks
-4. Look for compensation patterns using `code/analysis/compensation_detector.py`
-5. Submit to `data/community/` via PR — especially if you find **no** compensation (that's equally valuable)
+Do not submit:
+
+- model weights;
+- datasets;
+- private corpus or training corpus excerpts;
+- benchmark results or eval results without human review;
+- power traces from private systems;
+- endpoint, token, secret, or private key material;
+- client, customer, or deployment claims;
+- private harness, workflow, or infrastructure details.
+
+Measurement or result contributions require human review before they can be described as public evidence.
+
+License files are not changed by contribution. Any license change requires human review.
